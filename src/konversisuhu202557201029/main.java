@@ -36,7 +36,7 @@ public final class main extends javax.swing.JFrame {
         if (satuanAsal == "Celcius" && satuanTujuan == "Celcius") {
             hasil = suhuAsal;
         } else if (satuanAsal == "Celcius" && satuanTujuan == "Reamur") {
-            hasil = suhuAsal*0.8;
+            hasil = 0.8*suhuAsal;
         } else if (satuanAsal == "Celcius" && satuanTujuan == "Kelvin") {
             hasil =suhuAsal+273.15;
         } else if (satuanAsal == "Celcius" && satuanTujuan == "Fahrenheit") {
@@ -72,6 +72,8 @@ public final class main extends javax.swing.JFrame {
         
         String derajat = satuanTujuan.substring(0,1);
         txtHasil.setText(String.valueOf(hasil+"\u00B0"+derajat));
+        //txtHasil.setText(String.format("%.2f", hasil)+"\u00B0"+derajat);  = mengurangi angka di belakang koma, (hanya 2 angka di belakang koma)
+        
         
     }
 
